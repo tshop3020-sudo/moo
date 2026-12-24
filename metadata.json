@@ -1,0 +1,6 @@
+{
+  "name": "ภารกิจนักล่าแคบหมู เจ๊วันเพ็ญ",
+  "description": "เกมอาร์เคดออนไลน์สุดสนุกจาก แคบหมูพรีเมียม เจ๊วันเพ็ญ วิ่งเก็บแคบหมูกรอบฟู หลบพริกและสิ่งกีดขวาง ลุ้นโบนัสพิเศษและโปรโมชั่นสุดคุ้ม",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
